@@ -9,7 +9,7 @@
 </p>
 
 > [!NOTE]
-> **The first Veyra GFX release is on its way.** It will appear here under **Releases**. On the [Discord](https://discord.gg/HFZTDdSNmJ) you hear about it first.
+> **The first beta is here:** [download it under Releases](https://github.com/mrcgibb9876-hash/VeyraGFX/releases). More pictures are on the [Veyra GFX website](https://mrcgibb9876-hash.github.io/VeyraGFX/), and you can talk to us on [Discord](https://discord.gg/HFZTDdSNmJ).
 
 ## See the difference
 
@@ -40,9 +40,9 @@ Veyra GFX is a free Windows app for **NVIDIA GeForce RTX** cards. It brings **DL
 
 <p align="center"><img src="images/in-game-panel-dark-light.png" alt="The Veyra GFX menu in the game, dark and light" width="800"></p>
 
-## Coming soon: path tracing in Shadow of the Tomb Raider
+## Experimental: path tracing in Shadow of the Tomb Raider
 
-One real sun, traced ray by ray. A whole day from sunrise to midnight. A flashlight for Lara, and fire arrows that light up the jungle.
+One real sun, traced ray by ray. A whole day from sunrise to midnight. A flashlight for Lara, and fire arrows that light up the jungle. It is in the first beta, off until you turn on **Path tracing** in the game's settings in the app. It needs the Steam version, DirectX 12 and an RTX card with 12 GB of memory, and it is heavy.
 
 <p align="center"><a href="https://youtu.be/e7EpmHFpX7Q"><img src="images/video-tomb-raider.jpg" alt="Watch the video: Shadow of the Tomb Raider with full path tracing" width="760"></a></p>
 <p align="center"><b><a href="https://youtu.be/e7EpmHFpX7Q">Watch it on YouTube</a></b></p>
